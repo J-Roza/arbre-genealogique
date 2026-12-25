@@ -92,7 +92,7 @@
 <section>
   <h2>Informations manquantes</h2>
   <ul>
-    <li>Parents de Noël Moreau : Édouard Fulbert Moreau et Octavia Gabrielle Gavard (information de la famille, 25 décembre 2026). Dates et lieux à compléter. La piste Ernest Moreau et Blanche Pérot, proposée le 22 décembre d'après l'arbre Geneanet boutetseverine, était fausse et a été retirée du dessin et du GEDCOM.</li>
+    <li>Parents de Noël Moreau : Édouard Fulbert Moreau et Octavia Gabrielle Gavard (information de la famille, 25 décembre 2026). Le fichier des décès de l'INSEE donne Octavie Gabrielle Gavard, née le 27 août 1904 à Avocourt (Meuse), décédée le 3 avril 1979 au Blanc (Indre) : c'est l'orthographe « Octavie » qui est retenue. Mariage en 1929 à Bournan (Indre-et-Loire), relevé sous la forme « Gavan Gabrielle Octavie » (relevé collaboratif Geneanet, arbres cynthiabeau, hdelestre, famillesdetouraine). Enfants selon l'arbre cynthiabeau : Yvette Albertine Fageon (Tours 31 décembre 1922 - Le Blanc 8 février 2000, née sept ans avant le mariage sous un autre nom, donc peut-être demi-soeur de Noël), Gérard et Noël. Gérard est en orange : ses dates viennent d'un rapprochement avec Gérard Fulbert Moreau, né le 30 juin 1930 à Bournan, décédé le 8 juillet 2010 à Château-Gontier (fichier des décès), à confirmer. Parents d'Octavie Gabrielle non trouvés : elle est absente des arbres Geneanet qui reconstituent les Gavard d'Avocourt (pvugar, dfx), dont les naissances relevées s'arrêtent vers 1902. Il faut son acte de naissance de 1904 (Archives de la Meuse) ou l'acte de mariage de 1929 à Bournan. Rien trouvé sur les dates d'Édouard Fulbert Moreau, absent du fichier des décès (sans doute décédé avant 1970). La piste Ernest Moreau et Blanche Pérot, proposée le 22 décembre d'après l'arbre Geneanet boutetseverine, était fausse et a été retirée du dessin et du GEDCOM.</li>
     <li>Famille Grange : Maurice Grange est confirmé comme père de Monique, et Vincent Grange comme son frère (information de la famille, 25 décembre 2026). Leurs cases ne sont plus en orange. L'ascendance de Maurice reste tirée d'arbres Geneanet, non vérifiée sur les actes. Annie reste en orange : son identification avec Thérèse Annie Mauricette Grange n'est pas confirmée.</li>
     <li>Grand-mère maternelle, Jeannine ou Josiane : nom de famille, dates. Elle n'est pas Jeannine Jacqueline Grange (Coignières 29 août 1929 - Coulommiers 30 mars 2005), qui est la soeur de Maurice Joachim et l'épouse de Raymond Robert Cordier.</li>
     <li>Information de la famille du 23 décembre 2026 : le grand-père paternel d'Aude est bien Noël Gabriel Moreau, et les parents de Monique sont Maurice Grange et Jeanine Clerc. Le fichier des décès contient Jeannine Claudia Clerc, née à Jouy-sur-Morin le 26 novembre 1925 et morte à Rebais le 21 juillet 2023 : identification confirmée par Jonathan le 23 décembre 2026 (Jouy-sur-Morin touche La Ferté-Gaucher, et Vincent Grange y meurt en 2001). Une famille Clerc vit à Jouy-sur-Morin, hameau de La Chair aux Gens : Claude Étienne Clerc, papetier venu du Doubs (vers 1835 - 1897), et Marguerite Bourbon ; leurs fils Étienne Octave (né en 1873), Eugène Armand (né en 1879) et Jules (1887-1931, croix de guerre, marié en 1908 à Louise Octavie Cordellier, 1880-1963). Jeannine Claudia est sans doute une petite-fille de Claude Étienne (d'où Claudia), mais aucun arbre ne dit de quel fils ; si c'est Jules, le prénom Jules de Vincent Jules Maxime viendrait de lui, et Maxime du père de Maurice. Une homonyme, Jeannine Mauricette Clerc (Drancy 1924 - Saint-Rémy-de-Provence 2026), est moins vraisemblable vu les lieux. La piste Jeannine Mauricette Armand ci-dessous est abandonnée.</li>
@@ -156,11 +156,18 @@ const people = {
   // Grands-parents
   noel:     { first: "Noël", name: "Noël MOREAU", sex: "m",
               lines: ["né le 24 déc. 1934, Le Blanc (36)", "† 11 mai 2022, Provins (77)"],
-              father: "edouard", mother: "gavard" },
+              father: "edouard", mother: "gavard",
+              sibsBefore: ["yvettef", "gerardm"] },
+  yvettef:  { first: "Yvette", name: "Yvette Albertine FAGEON", sex: "f",
+              lines: ["née le 31 déc. 1922, Tours (37)", "† 8 février 2000, Le Blanc (36)", "née avant le mariage de 1929"] },
+  gerardm:  { first: "Gérard", name: "Gérard Fulbert MOREAU", sex: "m", verify: true,
+              lines: ["né le 30 juin 1930, Bournan (37)", "† 8 juillet 2010, Château-Gontier"] },
 
   // Parents de Noël Moreau, donnés par la famille le 25 décembre 2026
-  edouard:  { first: "Édouard Fulbert", name: "Édouard Fulbert MOREAU", sex: "m", lines: ["père de Noël Moreau"] },
-  gavard:   { first: "Octavia", name: "Octavia Gabrielle GAVARD", sex: "f", lines: ["mère de Noël Moreau"] },
+  edouard:  { first: "Édouard Fulbert", name: "Édouard Fulbert MOREAU", sex: "m", lines: ["père de Noël Moreau"],
+              flag: "marié en 1929, Bournan (37)" },
+  gavard:   { first: "Octavie", name: "Octavie Gabrielle GAVARD", sex: "f",
+              lines: ["née le 27 août 1904, Avocourt (55)", "† 3 avril 1979, Le Blanc (36)"] },
   claudette: { first: "Claudette", name: "Claudette DUNAS", sex: "f",
               lines: ["née le 2 mai 1940, Blois (41)", "† 5 mars 2016, Provins (77)"],
               father: "aimedunas", mother: "foucher",
