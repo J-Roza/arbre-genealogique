@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<title>Arbre généalogique - Famille Moreau</title>
+<style>
+  body { font-family: "Segoe UI", Arial, sans-serif; margin: 24px; color: #1f2933; background: #fafaf7; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .sub { color: #5b6770; margin: 0 0 18px; font-size: 14px; }
+  #tree { overflow-x: auto; background: #fff; border: 1px solid #e1e4e8; border-radius: 8px; padding: 8px; }
+  #tree svg { display: block; margin: 0 auto; }
+  .gen { font-size: 11px; fill: #8a949c; letter-spacing: 1px; }
+  .box { fill: #fff; stroke-width: 2; }
+  .box.m { stroke: #3b6ea5; fill: #f3f7fc; }
+  .box.f { stroke: #b0527a; fill: #fcf4f8; }
+  .box.unknown { stroke: #a9b1b8; fill: #f7f7f7; stroke-dasharray: 6 4; }
+  .box.averif { stroke: #c77700; fill: #fff1cc; }
+  .name { font-size: 13px; font-weight: 600; fill: #1f2933; }
+  .line { font-size: 11.5px; fill: #44505a; }
+  .flag { font-size: 11px; fill: #a15c00; font-style: italic; }
+  .unknown-text { fill: #7b858d; }
+  .link { fill: none; stroke: #7b858d; stroke-width: 1.5; }
+  .link.uncertain { stroke-dasharray: 5 4; }
+  .marriage { stroke: #7b858d; stroke-width: 1.5; }
+  .legend { font-size: 13px; color: #44505a; margin: 10px 0 0; }
+  .legend span { display: inline-block; margin-right: 18px; }
+  .sw { display: inline-block; width: 14px; height: 14px; vertical-align: -2px; margin-right: 6px; border: 2px solid; border-radius: 3px; }
+  section { max-width: 900px; margin-top: 26px; font-size: 14px; line-height: 1.5; }
+  h2 { font-size: 16px; margin: 0 0 6px; }
+  li { margin-bottom: 3px; }
+  @media print {
+    @page { size: A3 landscape; margin: 10mm; }
+    body { margin: 0; background: #fff; }
+    #tree { border: none; padding: 0; overflow: visible; }
+    #tree svg { max-width: 100%; height: auto; }
+    .scrollhint { display: none; }
+    section { page-break-before: always; }
+  }
+</style>
+</head>
+<body>
+
+<h1>Arbre généalogique d'Aude Moreau</h1>
+<p class="sub">Ascendance connue au 22 décembre 2026. Les cases en pointillés sont à compléter. <span class="scrollhint">L'arbre est large : faire défiler horizontalement.</span> Voir aussi l'<a href="arbre.html">arbre de Jonathan Roza</a>.</p>
+
+<div id="tree"></div>
+
+<p class="legend">
+  <span><i class="sw" style="border-color:#3b6ea5;background:#f3f7fc"></i>Homme</span>
+  <span><i class="sw" style="border-color:#b0527a;background:#fcf4f8"></i>Femme</span>
+  <span><i class="sw" style="border-color:#a9b1b8;background:#f7f7f7;border-style:dashed"></i>Personne à identifier</span>
+  <span><i class="sw" style="border-color:#c77700;background:#fff1cc"></i>Rattachement probable, à vérifier (branche d'Ernest Moreau, branche de Maurice Grange, fratrie Grange de La Ferté-Gaucher)</span>
+</p>
+
+<section>
+  <h2>Sources</h2>
+  <ul>
+    <li>Aude, ses parents, ses grands-parents et les frères et soeurs d'Alain : indications de Jonathan Roza, 22 décembre 2026. Les personnes en vie n'ont fait l'objet d'aucune recherche en ligne. L'ordre de naissance des frères et soeurs d'Alain n'est pas connu.</li>
+    <li>Claudette Jacqueline Dunas : fichier des décès de l'INSEE (née à Blois le 2 mai 1940, morte à Provins le 5 mars 2016), identification confirmée par Jonathan.</li>
+    <li>Noël Gabriel Moreau : fichier des décès de l'INSEE (né au Blanc, Indre, le 24 décembre 1934, mort à Provins le 11 mai 2022), retrouvé grâce aux indications de Jonathan (décès en mai 2022, naissance au Blanc). Le fichier donne le 24 décembre et non le 25 retenu par la famille. Le Blanc est dans l'Indre, à une centaine de kilomètres au sud de Blois.</li>
+    <li>Famille Dunas : arbres Geneanet tacheux, nmetzler et canif82, non vérifiés sur les registres. Ils donnent Claudette Jacqueline parmi les douze enfants d'Aimé Adrien Dunas et d'Agathe Olga Foucher, mariés à Blois le 15 septembre 1923.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Famille Dunas</h2>
+  <ul>
+    <li>Les Dunas viennent de la Sarthe, autour de La Ferté-Bernard (Cherré, Cherreau, Bonnétable, puis Lamnay), où ils sont couvreurs et charpentiers de père en fils depuis François Dunas, né en 1680. Ils arrivent en Loir-et-Cher (Mondoubleau, puis Blois) avec Basile Aimé Henri, maréchal-ferrant puis employé au chemin de fer, mobilisé en 1914 dans le train des équipages.</li>
+    <li>Prosper Aimé Dunas (1849-1909) est un enfant naturel de Françoise Aimée Dunas, domestique puis tapissière, morte à Paris en 1876 : il porte le nom de sa mère, et son père est inconnu. Il épouse en 1875 sa cousine germaine Eugénie Neveu, fille d'Euphrasie Dunas, la soeur de sa mère. Basile Jacques Dunas et Françoise Doyen sont donc deux fois les ancêtres d'Aude.</li>
+    <li>Frères et soeurs de Claudette cités par les arbres : André Charles (1921-2000), Aimé Louis Henri (1924-1944), Jacques Louis (1926-1989), Henri Jean Claude, Jean Claude, Roland Edgard, Louise Olga, Yvonne Françoise, Simonne Françoise, Françoise, Philippe, et un enfant mort-né. Seuls les trois premiers, dont les dates sont publiées, sont dessinés.</li>
+    <li>Aimé Louis Henri Dunas, né à Blois en 1924, est mort en déportation en Allemagne en 1944 ; il figure dans le relevé des morts en déportation et sur un monument commémoratif à Blois. Le lieu varie selon les arbres (Buchenwald, Nordhausen) : à vérifier.</li>
+    <li>Aimé Adrien Dunas se remarie après 1948 avec Yvonne Messager (1921-2014). Son métier varie selon les arbres : maréchal-ferrant ou marin au long cours.</li>
+    <li>Ancêtres cités non dessinés : Michel Poussin et Marguerite Boucher, parents de Françoise Poussin.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Familles Foucher et Prouteau</h2>
+  <ul>
+    <li>Source : arbre Geneanet alebert (Alain Lebert), repris par une dizaine d'autres arbres ; non vérifié sur les registres. Tout se passe en Sologne, dans le Loir-et-Cher : Dhuizon, Bracieux, Tour-en-Sologne, Cour-Cheverny, puis Blois.</li>
+    <li>Foucher : le nom se transmet deux fois par les femmes. Charles Sosthène Foucher (1869-1935), boucher, est le fils naturel de Marie Foucher (1836-1892), domestique à Dhuizon, elle-même fille naturelle de Marie Fouchet (1816-1881), domestique et journalière. Les deux pères sont inconnus. Marie Foucher épouse en 1875 Anselme Anacharsis Cohier.</li>
+    <li>Plus haut, François Foucher (1769-1821) vient de Cernoy-en-Berry, dans le Loiret, et épouse Marie Menuet à Dhuizon en 1815. Son père Lambert Siméon Foucher (1737-1784) est né à Gien, fils de Lambert Foucher (1713-1748) et de Marguerite Allard (1719-1757). Le lieu de décès de Solange Gessat (« Autruy-sur-Juine ») est douteux et n'est pas repris dans le dessin.</li>
+    <li>Prouteau : une lignée de vignerons de Cour-Cheverny, où trois Silvain Prouteau se suivent de père en fils (1717, 1745, 1776). Au-dessus : Louis Prouteau (vers 1681-1731), qui épouse à Cour-Cheverny le 5 avril 1712 Magdeleine Couteau (ou Coutelle), veuve de Simon Chassier et fille de Daniel Simon Coutelle et de Françoise Carré ; puis André Prouteau et Silvine Brelue, sans dates. La lignée quitte Cour-Cheverny pour Tour-en-Sologne avec le mariage de 1774, puis pour Bracieux.</li>
+    <li>François Prouteau (1813-1904), charretier, neuvième de dix enfants, mort à 91 ans. Premier mariage à Bracieux le 30 avril 1843 avec Marie-Caroline Legout (1821-1870), quatre enfants : Caroline Héléna (1844-1855), François (né en 1845), Henri Théodore (né en 1849), un enfant mort à la naissance en 1858. Second mariage à Bracieux le 21 juin 1874 avec Sophie Segret, de 29 ans sa cadette, trois enfants : Marie-Caroline (1876-1949), Angéline (1879-1957), Georges (1882-1965). Il a 66 ans à la naissance d'Angéline. Au recensement de 1891, rue des Bluettes à Bracieux, il vit seul à 78 ans avec Marie (14 ans), Angéline (10 ans) et Georges (9 ans), leur mère étant morte en 1885.</li>
+    <li>Frères et soeurs de François Prouteau (enfants de Silvain et de Marie-Anne Rilly, mariés à Tour-en-Sologne le 22 décembre 1794) : Silvain Jacques (1795-1799), François (1797-1856), Anne (née en 1799), Charlotte Louise Caroline (1801-1804), Marthe (1804-1805), Frédéric (né en 1806), Marguerite Ursule (1808-1811), Catherine (née en 1810), Hélène (1815-1877).</li>
+    <li>Segret et Corset : familles de vignerons et de bûcherons de Châtillon-sur-Cher, venues à Bracieux.</li>
+    <li>Ancêtres cités non dessinés : Jacques Menuet (vers 1725-1765) et Anne Chesneau (1723-1786) ; Pierre Brinas (1718-1785) et Magdeleine Chesneau (1722-1771) ; Pierre Gessat (né en 1692) et Jeanne Lepin (1696-1770) ; Guillaume Guignebert (né en 1682) et Marie Lemoine ; Louis Berrue et Anne Guignard ; Jacques Fide (1683-1727) et Marie Maunoir ; Jacques Rilly (vers 1680-1734) et Anne Péan (1672-1712) ; Silvain Ragueneau (1675-1720) et Marie Riou ; Étienne Michou et Anne Leblond ; François Segret (né en 1696) et Anne Goumin ; Jean Chuet et Marie Ragot ; Pierre Courtas et Madeleine Ragot (vers 1735-1808) ; Étienne Corset et Anne Bouteau ; François Hardouin et Marie Croisé.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Informations manquantes</h2>
+  <ul>
+    <li>Parents de Noël Moreau : il ne figure dans aucun arbre Geneanet, et son acte de naissance (Le Blanc, 1934) n'est pas encore en ligne. La mairie du Blanc peut en délivrer une copie intégrale à ses descendants ; elle donnera les noms, âges et métiers de ses parents.</li>
+    <li>Piste à confirmer pour les parents de Noël Moreau, dessinée en orange avec un lien en pointillés (Jonathan la juge probable, 22 décembre 2026) : Ernest Moreau (né au Blanc le 9 février 1905, mort à Châtillon-sur-Indre le 9 juillet 1990) et Blanche Aimée Pérot (1910-1990), mariés au Blanc le 16 décembre 1929, d'après l'arbre Geneanet boutetseverine, qui ne leur donne aucun enfant (les personnes récentes y sont masquées). Indices : mariage au Blanc cinq ans avant la naissance de Noël, et un frère d'Ernest nommé René Gabriel (1909-1969), ce qui expliquerait le second prénom Gabriel. Ce n'est pas une preuve : plusieurs familles Moreau vivaient au Blanc. Si la piste est bonne, la lignée continue avec Louis Eugène Moreau (1873-1948), né à Pouligny-Saint-Pierre, et Françoise Clémence Augustine Blanchard (1880-1956), fille de Georges Blanchard (1846-1919) et de Marie Marguerite Barriat (1854-1915). L'arbre ne donne pas les parents de Louis Eugène Moreau, de Blanche Pérot ni de Georges Blanchard. Marie Boutet (1808-1835) est fille naturelle d'une autre Marie Boutet (1788-1860).</li>
+    <li>Grand-mère maternelle, Jeannine ou Josiane : nom de famille, dates. Elle n'est pas Jeannine Jacqueline Grange (Coignières 29 août 1929 - Coulommiers 30 mars 2005), qui est la soeur de Maurice Joachim et l'épouse de Raymond Robert Cordier.</li>
+    <li>Information de la famille du 23 décembre 2026 : le grand-père paternel d'Aude est bien Noël Gabriel Moreau, et les parents de Monique sont Maurice Grange et Jeanine Clerc. Le fichier des décès contient Jeannine Claudia Clerc, née à Jouy-sur-Morin le 26 novembre 1925 et morte à Rebais le 21 juillet 2023 : identification confirmée par Jonathan le 23 décembre 2026 (Jouy-sur-Morin touche La Ferté-Gaucher, et Vincent Grange y meurt en 2001). Une famille Clerc vit à Jouy-sur-Morin, hameau de La Chair aux Gens : Claude Étienne Clerc, papetier venu du Doubs (vers 1835 - 1897), et Marguerite Bourbon ; leurs fils Étienne Octave (né en 1873), Eugène Armand (né en 1879) et Jules (1887-1931, croix de guerre, marié en 1908 à Louise Octavie Cordellier, 1880-1963). Jeannine Claudia est sans doute une petite-fille de Claude Étienne (d'où Claudia), mais aucun arbre ne dit de quel fils ; si c'est Jules, le prénom Jules de Vincent Jules Maxime viendrait de lui, et Maxime du père de Maurice. Une homonyme, Jeannine Mauricette Clerc (Drancy 1924 - Saint-Rémy-de-Provence 2026), est moins vraisemblable vu les lieux. La piste Jeannine Mauricette Armand ci-dessous est abandonnée.</li>
+    <li>Parents de Jeanine Clerc, recherche du 23 décembre 2026 : non trouvés. Les arbres Geneanet (templier1701, aherbette, michleg1, sbadol) ne donnent à Jules Clerc et Louise Octavie Cordellier (Jouy-sur-Morin 1880-1963, veuve de Jules Louis Rémy) que deux enfants, Pierre Louis (1908-1908) et Julienne Jeanne (1918-1976, pupille de la nation en 1931, épouse d'André René Raton) ; Louise Octavie aurait eu 45 ans en 1925, ce qui rend la filiation peu probable sans l'exclure. Rien n'est connu de la descendance d'Eugène Armand Clerc (né en 1879) ni d'Étienne Octave Clerc (né en 1873). Autres Clerc nés à Jouy-sur-Morin dans le fichier des décès : Gilles Georges Constant (1941-2010), lien inconnu. Sources à consulter : acte de naissance de Jeanine (Jouy-sur-Morin, 26 novembre 1925) et recensements de Jouy-sur-Morin de 1926, 1931 et 1936 aux Archives de Seine-et-Marne, dont les archives en ligne sont fermées depuis le 21 décembre 2026 (panne annoncée sur le site).</li>
+    <li>Piste abandonnée pour la grand-mère maternelle (recherche du 22 décembre 2026) : Jeannine Mauricette Armand, née à Rebais le 13 janvier 1928, morte à Coulommiers le 8 novembre 1998 (fichier des décès). Ses deux prénoms sont exactement les deuxième et troisième prénoms de Chantal Jeannine Mauricette Grange ; Rebais est à une dizaine de kilomètres de La Ferté-Gaucher ; elle aurait 24 ans en 1952 et 36 ans en 1964. Rien ne prouve qu'elle ait épousé un Grange : le fichier des décès ne donne que le nom de naissance. Parents possibles, non confirmés : Maurice André Armand (Rebais 1901-1990) et Jeanne Henriette Grosseret, mariés à Viels-Maisons (Aisne) le 15 mars 1926 (arbre Geneanet chloe77100, qui ne liste pas leurs enfants). Conséquence : le prénom Mauricette des filles pourrait venir de la mère et non du père, ce qui affaiblit un des indices en faveur de Maurice Grange. Parmi les femmes prénommées Jeannine, Jeanine, Janine, Josiane, Josianne, Josette, Jocelyne, Georgette ou Joséphine, nées entre 1922 et 1938 et mortes à La Ferté-sous-Jouarre, La Ferté-Gaucher, Coulommiers ou Jouy-sur-Morin, 38 sont nées dans le secteur ; les deux autres nées à La Ferté-Gaucher même sont Jeannine Germaine Salmon (1928-1998) et Josiane Irène Gilbert (1937-2008, trop jeune pour une naissance en 1952).</li>
+    <li>Père probable de Monique, dessiné en orange avec un lien en pointillés : Jonathan indique le 22 décembre 2026 que le père s'appelait peut-être Maurice. Le fichier des décès contient Maurice Joachim Grange, né à Coignières (Yvelines) le 14 mai 1924 et mort à Coulommiers le 27 mai 1986. Indices : Chantal et Thérèse Annie portent Mauricette en troisième prénom, Vincent porte Maxime (prénom du père de Maurice), Coulommiers est à une vingtaine de kilomètres de La Ferté-Gaucher. Écart : il meurt en mai 1986 et non avant 1986. Ce n'est pas une preuve ; l'acte de naissance de Monique tranchera.</li>
+    <li>Recoupement du 22 décembre 2026 sur Maurice Joachim Grange. Pour : (1) c'est le seul Maurice Grange du fichier des décès mort en Seine-et-Marne avant 1988 ; (2) les prénoms des trois enfants nés à La Ferté-Gaucher reprennent ceux de sa famille : Mauricette deux fois (Maurice), Maxime (son père), Jules (son arrière-grand-père Jules Bordereau), Jeannine (sa soeur) ; (3) sa grand-mère Juliette Bordereau meurt à La Ferté-Gaucher le 11 août 1952, cinq mois après la naissance de Thérèse Annie au même endroit ; (4) aucun autre Grange du fichier, mort avant 1988, n'est né ou mort autour de La Ferté-Gaucher, Rebais, Jouarre ou Coulommiers avec un âge compatible, hormis son frère Raymond Jean (1928-1979, Meaux). Contre : (1) il meurt en mai 1986 et non avant 1986 ; (2) aucun arbre Geneanet (chaton1908, ledauphin, bemol58, r2rroger) ne lui donne d'épouse ni d'enfants, les personnes récentes y étant masquées ; (3) le lien passe par Chantal, seule soeur reconnue par la famille, puisque Thérèse et Vincent ne disent rien à Aude ; (4) rien en ligne ne relie Monique elle-même à cette fratrie. Autre famille Grangé du secteur, examinée et sans candidat : Alcime Philéas Grangé (1866-1952), de La Chapelle-Véronge, dont le fils Fernand Robert (1897 - Coulommiers 1971, marié en 1921 à Marcelle Pitois) est trop âgé et sans enfant connu. Conclusion : piste solide mais non prouvée ; seul l'acte de naissance de Monique ou son dossier d'aide sociale à l'enfance peut la confirmer.</li>
+    <li>Si la piste est bonne, l'ascendance vient de l'arbre Geneanet chaton1908 (non vérifié) : Maxime Paul Grangé (né à Neufmoutiers-en-Brie le 15 mai 1883) et Georgina Armantine Houdot (née à Dammarie-les-Lys le 24 mai 1892), mariés à Ormeaux le 10 décembre 1908 ; puis Denis Généreux Grangé (Bezalles 1853 - Clichy 1924) et Joséphine Françoise Morin (Neufmoutiers 1864 - Paris 1944), mariés à Neufmoutiers le 8 mai 1880 ; Louis Denis Désiré Grangé (1814-1888) et Reine Adélaïde Fleuriot (1814-1896) ; Louis François Morin (1827-1868) et Adrienne Geneviève Aureau (née en 1835) ; Joachim Houdot (né en 1851, mort avant 1915) et Juliette Amandine Bordereau (1869-1952). Frères et soeurs de Maurice : Serge Maxime (1910-1968), Roland Georges (1913-1976), Geneviève Clotilde (1914-1946), Maxime Georges (1916-1981), Guy André (1920-1986), Maurice Jean (1922-1923), Denise Aimée (1925-1981), Marcel André (1927-1991), Raymond Jean (1928-1979), Jeannine Jacqueline (1929-2005), Carmen Georgina Louise (1931-2021), Éliane.</li>
+    <li>Branches Houdot et Bordereau (recherche du 22 décembre 2026, arbres Geneanet ledauphin et chaton1908, non vérifiés ; elles ne valent que si Maurice Grange est bien le père de Monique). Joachim Houdot, garde particulier, né à Pécy le 21 mars 1851, mort à Ormeaux le 25 octobre 1910, veuf de Louise Clémence Courtin (1857-1887, épousée à Pécy le 22 juillet 1879), remarié à Nesles le 8 mars 1888 avec Juliette Armantine (ou Amandine) Bordereau. Le nom s'écrit Oudot aux générations anciennes : Pierre Sévère Houdot (Nangis 1829 - Provins 1911) et Marie Célestine Richard (Jouy-le-Châtel 1826 - Provins 1914) ; François Joseph Oudot, berger (Pécy 1798-1837), et Catherine Joséphine Gouet (née à Villiers-Saint-Georges en 1795) ; Pierre Charles Oudot, berger (né à Pécy vers 1744, mort en 1818), et Marie Thérèse Jeannot (Pécy 1767-1850). Côté Bordereau : Jules Alexandre Bordereau (Vaudoy-en-Brie 1837 - Nesles 1902) et Armantine Célestine Houdry (née à Touquin en 1848) ; François Alexandre Bordereau (1807-1871) et Félicité Médarde Émélie Daras (1811-1901), de Vaudoy-en-Brie ; Alexandre Eugène Houdry (Jouy-sur-Morin 1821 - Nesles 1898) et Marie Rosalie Lefèvre. Indice de plus pour la piste Maurice : Juliette Bordereau, sa grand-mère, meurt à La Ferté-Gaucher le 11 août 1952, l'année et le lieu de naissance de Thérèse Annie Grange. Selon l'arbre ledauphin, Maxime Paul Grangé est mort en 1946 et Georgina Houdot à Meaux le 17 novembre 1977 ; le couple est recensé à Coignières en 1931.</li>
+    <li>Annie et un autre frère : Thérèse et Vincent ne disent rien à Aude, qui se souvient d'une Annie et d'un autre frère (22 décembre 2026). Thérèse Annie Mauricette Grange a pu porter Annie comme prénom d'usage : elle est dessinée sous ce prénom, en orange. Le frère au prénom inconnu est dessiné en orange, avec Vincent Jules Maxime comme simple possibilité.</li>
+    <li>Famille Grange, recherche du 22 décembre 2026 : sans le prénom du grand-père, rien ne permet de l'identifier. Le fichier des décès ne contient aucun Grange né à La Ferté-sous-Jouarre. D'après Jonathan, le grand-père est mort avant 1986. Hommes de ce nom morts en Seine-et-Marne avant 1986 et en âge d'être le père de Monique (née en 1964) : près de La Ferté-sous-Jouarre, Claudius François (Les Pavillons-sous-Bois 7 mars 1927 - Meaux 25 septembre 1975), Raymond Jean (Coignières 25 février 1928 - Meaux 27 janvier 1979), Ernest Georges (Roanne 27 mars 1905 - Isles-les-Meldeuses 14 juillet 1981) ; plus loin dans le département, Fernand Pierre (1912 - Vaux-le-Pénil 1977), Lucien Clément (1907 - Bannost 1978), Maxime Georges (1916 - Livry-sur-Seine 1981). Ce sont de simples homonymes, sans lien établi ; le grand-père a pu mourir hors du département. Aucune Josiane décédée sous le nom de Grange ne correspond.</li>
+    <li>Frères et soeurs d'Aude. Monique Grange a sept frères et soeurs : Ghislaine, Josette et Xavier sont dessinés (ordre de naissance inconnu), les quatre autres prénoms manquent.</li>
+    <li>Monique Grange et ses frères et soeurs ont été placés à la DDASS (indication de Jonathan, 22 décembre 2026). Cela explique le peu d'informations sur leurs parents. Une personne placée peut demander son dossier d'aide sociale à l'enfance au conseil départemental qui l'a suivie (ici sans doute la Seine-et-Marne) : il contient en général l'état civil des parents, les décisions de placement et les lieux d'accueil. Seule Monique, ou ses frères et soeurs pour leur propre dossier, peut faire cette demande.</li>
+    <li>Chantal Grange : Jonathan indique le 22 décembre 2026 que Monique avait probablement une soeur Chantal, sûrement décédée. Le fichier des décès contient Chantal Jeannine Mauricette Grange, née à La Ferté-Gaucher le 3 mars 1956 et morte à La Ferté-sous-Jouarre (ville natale de Monique) le 11 décembre 2017 : identification probable, dessinée en orange. Deux autres Grange sont nés à La Ferté-Gaucher dans les mêmes années et partagent avec elle un troisième prénom (Mauricette) : Thérèse Annie Mauricette (23 mars 1952 - Beauvais, 21 juin 2024) et Vincent Jules Maxime (20 avril 1953 - Jouy-sur-Morin, 2 janvier 2001). Ils sont sans doute de la même fratrie et sont dessinés en orange comme frère et soeur possibles de Monique. Avec Ghislaine, Josette et Xavier, cela ferait six des sept frères et soeurs. Une Éléonore Grange, née à Dortan (Ain) en 1912, est morte à La Ferté-Gaucher en 1977 : lien inconnu.</li>
+    <li>Josette Grange : une Josette Gisèle Georgette Grange, née à Bannost (Seine-et-Marne) le 4 juin 1946, est morte à Provins le 14 mars 2022 (fichier des décès de l'INSEE). Jonathan indique que la soeur de Monique est bien morte à Provins en 2022, mais le reste ne colle pas (18 ans d'écart avec Monique, parents différents) : identification écartée pour l'instant, dates non reprises dans le dessin.</li>
+    <li>Famille de cette Josette de Bannost, écartée : Lucien Clément Grangé, né au Chêne-Guillemot (Saint-Hilliers) le 25 avril 1907, pupille de la nation en 1919, mort le 29 mai 1978 (à Nangis selon l'arbre Geneanet voulton, à Bannost selon le fichier des décès), marié en 1932 avec Pervenche Palmyre Hortense Pognant ; fils de Julien Amédée Grangé (né à Bannost vers 1879) et d'Angèle Alice Bouvot, mariés à Bannost en 1906. L'arbre ne liste pas leurs enfants : le lien avec Josette repose seulement sur le lieu (Bannost), les dates et le prénom Clément porté par un autre enfant né à Bannost. Autres Grange nés à Bannost dans ces années : Suzanne Monique (1935-2022) et les jumeaux Maurice (1938-2008) et René Clément (1938-2012).</li>
+    <li>Pourquoi cette piste est écartée : la mère de Monique est Josiane, alors que l'épouse de Lucien Clément est Pervenche Pognant, et Monique naît 18 ans après cette Josette. L'acte de naissance de Monique (La Ferté-sous-Jouarre, 1964) ou son dossier d'aide sociale à l'enfance donnera les vrais parents.</li>
+    <li>Date et lieu du mariage de Noël Moreau et Claudette Dunas, et de celui d'Alain Moreau et Monique Grange.</li>
+    <li>Parents d'Alphonse Ricordeau et d'Hortense Journet.</li>
+  </ul>
+</section>
+
+<script>
+// Pour ajouter une personne : créer une entrée ici, puis renseigner
+// "father" / "mother" sur son enfant avec l'identifiant choisi.
+// Fratrie : "sibsBefore" / "sibsAfter" sur la personne de la lignée directe.
+const people = {
+  aude:     { first: "Aude", name: "Aude MOREAU", sex: "f",
+              lines: ["née le 13 novembre 1986", "Kourou (Guyane)"],
+              father: "alain", mother: "monique", spouse: "jonathan" },
+  jonathan: { first: "Jonathan", name: "Jonathan ROZA", sex: "m",
+              lines: ["né le 4 juillet 1985", "Brou-sur-Chantereine (77)"] },
+
+  // Parents
+  alain:    { first: "Alain", name: "Alain MOREAU", sex: "m",
+              lines: ["né le 29 décembre 1958", "Provins (77)"],
+              father: "noel", mother: "claudette",
+              sibsBefore: ["isabelle", "claudine", "noella", "chantal", "francois", "bruno"] },
+  monique:  { first: "Monique", name: "Monique GRANGE", sex: "f",
+              lines: ["née le 12 mars 1964", "La Ferté-sous-Jouarre (77)"],
+              father: "mauriceg", mother: "josiane", uncertainParents: true,
+              sibsBefore: ["thereseg", "vincentg", "chantalg"], sibsAfter: ["ghislaine", "josette", "xavier"] },
+  // Fratrie Grange née à La Ferté-Gaucher (fichier des décès) : rattachement probable, à vérifier
+  thereseg: { first: "Annie", name: "Annie GRANGE", sex: "f", verify: true,
+              lines: ["née le 23 mars 1952, La Ferté-Gaucher", "† 21 juin 2024, Beauvais (60)", "Thérèse Annie à l'état civil ?"] },
+  vincentg: { first: "Frère", name: "Frère (prénom inconnu)", sex: "m", verify: true,
+              lines: ["peut-être Vincent GRANGE", "né le 20 avril 1953, La Ferté-Gaucher", "† 2 janvier 2001, Jouy-sur-Morin"] },
+  chantalg: { first: "Chantal", name: "Chantal GRANGE", sex: "f", verify: true,
+              lines: ["née le 3 mars 1956, La Ferté-Gaucher", "† 11 déc. 2017, La Ferté-sous-Jouarre", "soeur probable, à vérifier"] },
+  ghislaine: { first: "Ghislaine", name: "Ghislaine GRANGE", sex: "f", lines: ["soeur de Monique"] },
+  josette:  { first: "Josette", name: "Josette GRANGE", sex: "f",
+              lines: ["soeur de Monique", "morte en 2022 à Provins ?"] },
+  xavier:   { first: "Xavier", name: "Xavier GRANGE", sex: "m", lines: ["frère de Monique"] },
+  isabelle: { first: "Isabelle", name: "Isabelle MOREAU", sex: "f", lines: ["soeur d'Alain"] },
+  claudine: { first: "Claudine", name: "Claudine MOREAU", sex: "f", lines: ["soeur d'Alain"] },
+  noella:   { first: "Noella", name: "Noella MOREAU", sex: "f", lines: ["soeur d'Alain"] },
+  chantal:  { first: "Chantal", name: "Chantal MOREAU", sex: "f", lines: ["soeur d'Alain"] },
+  francois: { first: "François", name: "François MOREAU", sex: "m", lines: ["frère d'Alain"] },
+  bruno:    { first: "Bruno", name: "Bruno MOREAU", sex: "m", lines: ["frère d'Alain"] },
+
+  // Grands-parents
+  noel:     { first: "Noël", name: "Noël MOREAU", sex: "m",
+              lines: ["né le 24 déc. 1934, Le Blanc (36)", "† 11 mai 2022, Provins (77)"],
+              father: "ernest", mother: "perot", uncertainParents: true },
+
+  // Parents probables de Noël Moreau, à vérifier par son acte de naissance ("verify" : case orange).
+  // Source : arbre Geneanet boutetseverine (non vérifié).
+  ernest:   { first: "Ernest", name: "Ernest MOREAU", sex: "m", verify: true,
+              lines: ["né le 9 février 1905, Le Blanc (36)", "† 9 juillet 1990, Châtillon-sur-Indre", "père probable, à vérifier"],
+              flag: "marié le 16 décembre 1929, Le Blanc",
+              father: "louiseugene", mother: "fblanchard" },
+  perot:    { first: "Blanche", name: "Blanche PÉROT", sex: "f", verify: true,
+              lines: ["née le 29 nov. 1910, Rosnay (36)", "† 16 juin 1990, Le Blanc (36)", "mère probable, à vérifier"] },
+  louiseugene: { first: "Louis Eugène", name: "Louis Eugène MOREAU", sex: "m", verify: true,
+              lines: ["né le 9 nov. 1873, Pouligny-St-Pierre", "† 21 juin 1948, Le Blanc (36)", "cultivateur"],
+              flag: "marié le 18 décembre 1899, Le Blanc" },
+  fblanchard: { first: "Françoise", name: "Françoise BLANCHARD", sex: "f", verify: true,
+              lines: ["née le 5 janv. 1880, St-Hilaire-sur-Benaize", "† 14 février 1956, Le Blanc (36)"],
+              father: "gblanchard", mother: "barriat" },
+  gblanchard: { first: "Georges", name: "Georges BLANCHARD", sex: "m", verify: true,
+              lines: ["né le 30 déc. 1846, Mauvières (36)", "† 13 août 1919, Abilly (37)", "cultivateur, journalier"],
+              flag: "marié le 16 février 1874, Concremiers" },
+  barriat:  { first: "Marie Marguerite", name: "Marie Marguerite BARRIAT", sex: "f", verify: true,
+              lines: ["née le 28 janvier 1854, Chalais (36)", "† 23 oct. 1915, Le Blanc (36)", "domestique, cultivatrice"],
+              father: "lbarriat", mother: "berthelot" },
+  lbarriat: { first: "Louis", name: "Louis BARRIAT", sex: "m", verify: true,
+              lines: ["né le 23 déc. 1823, Journet (86)", "† 7 oct. 1859, Chalais (36)", "laboureur"],
+              flag: "marié le 28 avril 1851, Chalais" },
+  berthelot: { first: "Anne", name: "Anne BERTHELOT", sex: "f", verify: true,
+              lines: ["née le 1er déc. 1831, Bélâbre (36)", "† 4 mai 1911, Bélâbre (36)", "domestique"],
+              father: "lberthelot", mother: "boutet" },
+  lberthelot: { first: "Louis", name: "Louis BERTHELOT", sex: "m", verify: true,
+              lines: ["né le 31 oct. 1801, Chalais (36)", "† 5 février 1888, Chalais (36)", "cultivateur"],
+              flag: "marié le 22 février 1830, Lignac" },
+  boutet:   { first: "Marie", name: "Marie BOUTET", sex: "f", verify: true,
+              lines: ["née le 15 juillet 1808, Lignac (36)", "† 8 février 1835, Bélâbre (36)"] },
+  claudette: { first: "Claudette", name: "Claudette DUNAS", sex: "f",
+              lines: ["née le 2 mai 1940, Blois (41)", "† 5 mars 2016, Provins (77)"],
+              father: "aimedunas", mother: "foucher",
+              sibsBefore: ["andredunas2", "aimelouis", "jacqueslouis"] },
+  josiane:  { first: "Jeanine", name: "Jeanine CLERC", sex: "f",
+              lines: ["née le 26 nov. 1925, Jouy-sur-Morin", "† 21 juillet 2023, Rebais (77)"] },
+  // Père probable de Monique ("peut-être Maurice" selon la famille), à vérifier.
+  // Ascendance : arbre Geneanet chaton1908 (non vérifié).
+  mauriceg: { first: "Maurice", name: "Maurice GRANGE", sex: "m", verify: true,
+              lines: ["né le 14 mai 1924, Coignières (78)", "† 27 mai 1986, Coulommiers (77)", "dates probables, à vérifier"],
+              father: "maximeg", mother: "houdot" },
+  maximeg:  { first: "Maxime Paul", name: "Maxime Paul GRANGÉ", sex: "m", verify: true,
+              lines: ["né le 15 mai 1883, Neufmoutiers", "† 15 janvier 1946, Nandy (77)", "garde de propriété"],
+              flag: "marié le 10 décembre 1908, Ormeaux",
+              father: "denisg", mother: "morin" },
+  houdot:   { first: "Georgina", name: "Georgina HOUDOT", sex: "f", verify: true,
+              lines: ["née le 24 mai 1892, Dammarie-les-Lys", "† 17 novembre 1977, Meaux (77)"],
+              father: "jhoudot", mother: "bordereau" },
+  denisg:   { first: "Denis Généreux", name: "Denis Généreux GRANGÉ", sex: "m", verify: true,
+              lines: ["né le 9 août 1853, Bezalles (77)", "† 28 janv. 1924, Clichy (92)"],
+              flag: "marié le 8 mai 1880, Neufmoutiers",
+              father: "louisg", mother: "fleuriot" },
+  morin:    { first: "Joséphine", name: "Joséphine MORIN", sex: "f", verify: true,
+              lines: ["née le 3 mai 1864, Neufmoutiers", "† 25 février 1944, Paris 17e"],
+              father: "lmorin", mother: "aureau" },
+  louisg:   { first: "Louis Denis", name: "Louis Denis GRANGÉ", sex: "m", verify: true, lines: ["1814-1888"] },
+  fleuriot: { first: "Reine", name: "Reine FLEURIOT", sex: "f", verify: true, lines: ["1814-1896"] },
+  lmorin:   { first: "Louis François", name: "Louis François MORIN", sex: "m", verify: true, lines: ["1827-1868"] },
+  aureau:   { first: "Adrienne", name: "Adrienne AUREAU", sex: "f", verify: true, lines: ["née en 1835"] },
+  // Branches Houdot et Bordereau : arbres Geneanet ledauphin et chaton1908 (non vérifiés)
+  jhoudot:  { first: "Joachim", name: "Joachim HOUDOT", sex: "m", verify: true,
+              lines: ["né le 21 mars 1851, Pécy (77)", "† 25 octobre 1910, Ormeaux (77)", "garde particulier"],
+              flag: "marié le 8 mars 1888, Nesles",
+              father: "pshoudot", mother: "richard" },
+  bordereau: { first: "Juliette", name: "Juliette BORDEREAU", sex: "f", verify: true,
+              lines: ["née le 23 sept. 1869, Nesles (77)", "† 11 août 1952, La Ferté-Gaucher"],
+              father: "jbordereau", mother: "houdry" },
+  pshoudot: { first: "Pierre Sévère", name: "Pierre Sévère HOUDOT", sex: "m", verify: true,
+              lines: ["né le 16 janvier 1829, Nangis (77)", "† 26 avril 1911, Provins (77)"],
+              flag: "marié le 4 novembre 1850, Pécy",
+              father: "fjoudot", mother: "gouet" },
+  richard:  { first: "Marie Célestine", name: "Marie Célestine RICHARD", sex: "f", verify: true,
+              lines: ["née le 5 avril 1826, Jouy-le-Châtel", "† 7 octobre 1914, Provins (77)"] },
+  fjoudot:  { first: "François Joseph", name: "François Joseph OUDOT", sex: "m", verify: true,
+              lines: ["né le 10 août 1798, Pécy (77)", "† 26 mai 1837, Pécy (77)", "berger"],
+              flag: "marié le 20 mars 1828, Nangis",
+              father: "pcoudot", mother: "jeannot" },
+  gouet:    { first: "Catherine", name: "Catherine GOUET", sex: "f", verify: true,
+              lines: ["née le 29 juillet 1795", "Villiers-Saint-Georges (77)", "morte après 1861, Pécy"] },
+  pcoudot:  { first: "Pierre Charles", name: "Pierre Charles OUDOT", sex: "m", verify: true,
+              lines: ["né vers 1744, Pécy (77)", "† 26 juillet 1818, Pécy (77)", "berger"] },
+  jeannot:  { first: "Marie Thérèse", name: "Marie Thérèse JEANNOT", sex: "f", verify: true,
+              lines: ["née le 19 août 1767, Pécy (77)", "† 16 octobre 1850, Pécy (77)"] },
+  jbordereau: { first: "Jules", name: "Jules BORDEREAU", sex: "m", verify: true,
+              lines: ["né le 13 déc. 1837, Vaudoy-en-Brie", "† 6 avril 1902, Nesles (77)"],
+              flag: "marié le 25 février 1865, Touquin",
+              father: "fbordereau", mother: "daras" },
+  houdry:   { first: "Armantine", name: "Armantine HOUDRY", sex: "f", verify: true,
+              lines: ["née le 16 mars 1848, Touquin (77)", "morte après 1916"],
+              father: "ahoudry", mother: "lefevre" },
+  fbordereau: { first: "François", name: "François BORDEREAU", sex: "m", verify: true,
+              lines: ["né le 3 sept. 1807, Vaudoy-en-Brie", "† 17 mai 1871, Vaudoy-en-Brie"],
+              flag: "marié le 13 sept. 1830, Vaudoy" },
+  daras:    { first: "Félicité", name: "Félicité DARAS", sex: "f", verify: true,
+              lines: ["née en 1811, Vaudoy-en-Brie", "† 6 mai 1901, Vaudoy-en-Brie"] },
+  ahoudry:  { first: "Alexandre", name: "Alexandre HOUDRY", sex: "m", verify: true,
+              lines: ["né le 22 février 1821, Jouy-sur-Morin", "† 4 mai 1898, Nesles (77)"] },
+  lefevre:  { first: "Marie Rosalie", name: "Marie Rosalie LEFÈVRE", sex: "f", verify: true, lines: [] },
+  andredunas2: { first: "André", name: "André DUNAS", sex: "m", lines: ["1921-2000"] },
+  aimelouis: { first: "Aimé Louis", name: "Aimé Louis DUNAS", sex: "m",
+              lines: ["né en 1924, Blois (41)", "† 1944, en déportation"] },
+  jacqueslouis: { first: "Jacques", name: "Jacques DUNAS", sex: "m", lines: ["1926-1989"] },
+
+  // Famille Dunas, d'après les arbres Geneanet tacheux, nmetzler et canif82 (non vérifié)
+  aimedunas: { first: "Aimé Adrien", name: "Aimé Adrien DUNAS", sex: "m",
+              lines: ["né le 19 mai 1903, Condé-sur-Huisne", "† 12 nov. 1975, Blois (41)", "maréchal-ferrant"],
+              flag: "marié le 15 septembre 1923, Blois",
+              father: "basiledunas", mother: "ricordeau" },
+  foucher:  { first: "Agathe", name: "Agathe FOUCHER", sex: "f",
+              lines: ["née le 17 déc. 1903, Bracieux (41)", "† 23 avril 1948, Blois (41)"],
+              father: "charlesfoucher", mother: "prouteau" },
+  charlesfoucher: { first: "Charles", name: "Charles Sosthène FOUCHER", sex: "m",
+              lines: ["né le 14 avril 1869, Dhuizon (41)", "† 26 juillet 1935, Blois (41)", "boucher"],
+              flag: "marié le 23 avril 1900, Bracieux",
+              mother: "mariefoucher" },
+  prouteau: { first: "Angéline", name: "Angéline PROUTEAU", sex: "f",
+              lines: ["née le 1er juillet 1879, Bracieux", "† 16 nov. 1957, Blois (41)"],
+              father: "francoisprouteau", mother: "segret",
+              sibsBefore: ["mcprouteau"], sibsAfter: ["georgesprouteau"] },
+  mcprouteau: { first: "Marie-Caroline", name: "Marie-Caroline PROUTEAU", sex: "f",
+              lines: ["née en 1876, Bracieux (41)", "† 1949, Argenteuil (95)"] },
+  georgesprouteau: { first: "Georges", name: "Georges PROUTEAU", sex: "m",
+              lines: ["né en 1882, Bracieux (41)", "† 1965, Blois (41)"] },
+
+  // Familles Foucher, Prouteau et Segret, d'après l'arbre Geneanet alebert (non vérifié)
+  mariefoucher: { first: "Marie", name: "Marie FOUCHER", sex: "f",
+              lines: ["née le 3 août 1836, Dhuizon (41)", "† 17 janvier 1892, Dhuizon (41)", "domestique"],
+              mother: "mariefouchet" },
+  mariefouchet: { first: "Marie", name: "Marie FOUCHET", sex: "f",
+              lines: ["née le 3 février 1816, Neuvy (41)", "† 25 juillet 1881, Dhuizon (41)", "domestique, journalière"],
+              father: "francoisfoucher", mother: "menuet" },
+  francoisfoucher: { first: "François", name: "François FOUCHER", sex: "m",
+              lines: ["né le 26 mars 1769, Cernoy-en-Berry", "† 3 janvier 1821, Dhuizon (41)"],
+              flag: "marié en 1815",
+              father: "lambertfoucher", mother: "gessat" },
+  menuet:   { first: "Marie", name: "Marie MENUET", sex: "f",
+              lines: ["née le 11 mars 1787, Dhuizon (41)", "† 21 avril 1838, Dhuizon (41)"],
+              father: "claudemenuet", mother: "brinas" },
+  lambertfoucher: { first: "Lambert", name: "Lambert Siméon FOUCHER", sex: "m",
+              lines: ["né en 1737, Gien (45)", "† 8 janvier 1784, Cernoy-en-Berry"] },
+  gessat:   { first: "Solange", name: "Solange GESSAT", sex: "f",
+              lines: ["née le 8 avril 1739, Autry-le-Châtel", "† 22 mars 1791"] },
+  claudemenuet: { first: "Claude", name: "Claude MENUET", sex: "m",
+              lines: ["né le 12 mars 1754, Neung-sur-Beuvron", "† 26 sept. 1831, Montrieux"] },
+  brinas:   { first: "Anne", name: "Anne BRINAS", sex: "f",
+              lines: ["née le 17 mars 1753, Courmemin (41)", "† 29 avril 1821, Montrieux"] },
+  francoisprouteau: { first: "François", name: "François PROUTEAU", sex: "m",
+              lines: ["né le 23 mars 1813, Tour-en-Sologne", "† 21 déc. 1904, Bracieux (41)", "charretier"],
+              flag: "remarié le 21 juin 1874, Bracieux",
+              father: "silvain1776", mother: "rilly" },
+  segret:   { first: "Sophie", name: "Sophie SEGRET", sex: "f",
+              lines: ["née le 10 janv. 1842, Châtillon-sur-Cher", "† 22 février 1885, Bracieux (41)"],
+              father: "fsegret", mother: "corset" },
+  silvain1776: { first: "Silvain", name: "Silvain PROUTEAU", sex: "m",
+              lines: ["né le 15 janv. 1776, Tour-en-Sologne", "† 16 oct. 1825, Bracieux (41)"],
+              flag: "marié le 22 décembre 1794",
+              father: "silvain1745", mother: "berrue" },
+  rilly:    { first: "Marie-Anne", name: "Marie-Anne RILLY", sex: "f",
+              lines: ["née le 13 juin 1775, Tour-en-Sologne", "† 18 oct. 1848, Neuvy (41)"],
+              father: "jrilly", mother: "michou" },
+  silvain1745: { first: "Silvain", name: "Silvain PROUTEAU", sex: "m",
+              lines: ["né le 21 février 1745, Cour-Cheverny", "† 18 déc. 1820, Tour-en-Sologne", "vigneron"],
+              flag: "marié le 10 janvier 1774",
+              father: "silvain1717", mother: "guignebert" },
+  berrue:   { first: "Madeleine", name: "Madeleine BERRUE", sex: "f",
+              lines: ["née le 27 oct. 1747, Tour-en-Sologne", "† 11 août 1829, Tour-en-Sologne"],
+              father: "nberrue", mother: "fide" },
+  silvain1717: { first: "Silvain", name: "Silvain PROUTEAU", sex: "m",
+              lines: ["né le 25 oct. 1717, Cour-Cheverny", "† 25 mai 1783, Cour-Cheverny", "vigneron"],
+              flag: "marié le 22 novembre 1740",
+              father: "louisprouteau", mother: "couteau" },
+  louisprouteau: { first: "Louis", name: "Louis PROUTEAU", sex: "m",
+              lines: ["né vers 1681", "† 18 nov. 1731, Cour-Cheverny"],
+              flag: "marié le 5 avril 1712",
+              father: "andreprouteau", mother: "brelue" },
+  couteau:  { first: "Magdeleine", name: "Magdeleine COUTEAU", sex: "f",
+              lines: ["veuve de Simon Chassier"] },
+  andreprouteau: { first: "André", name: "André PROUTEAU", sex: "m", lines: [] },
+  brelue:   { first: "Silvine", name: "Silvine BRELUE", sex: "f", lines: [] },
+  guignebert: { first: "Marie Madeleine", name: "Marie Madeleine GUIGNEBERT", sex: "f",
+              lines: ["née le 7 août 1716, Cour-Cheverny", "† 11 oct. 1786, Cour-Cheverny"] },
+  nberrue:  { first: "Nicolas", name: "Nicolas BERRUE", sex: "m",
+              lines: ["né en 1715", "† 9 avril 1755, Tour-en-Sologne"] },
+  fide:     { first: "Marie Anne", name: "Marie Anne FIDE", sex: "f",
+              lines: ["née le 13 mai 1717, Bracieux (41)", "† 14 avril 1782, Tour-en-Sologne"] },
+  jrilly:   { first: "Jacques", name: "Jacques RILLY", sex: "m",
+              lines: ["né en 1749, Bracieux (41)", "† 23 juin 1800, Tour-en-Sologne"],
+              father: "jrilly2", mother: "ragueneau" },
+  michou:   { first: "Marie-Anne", name: "Marie-Anne MICHOU", sex: "f",
+              lines: ["née en 1754", "† 5 janvier 1831, Tour-en-Sologne"] },
+  jrilly2:  { first: "Jacques", name: "Jacques RILLY", sex: "m",
+              lines: ["né le 12 juil. 1703, Mont-près-Chambord", "† 26 nov. 1760, Bracieux (41)", "meunier"] },
+  ragueneau: { first: "Anne", name: "Anne RAGUENEAU", sex: "f",
+              lines: ["née vers 1718, Bauzy (41)", "† 5 nov. 1753, Bracieux (41)"] },
+  fsegret:  { first: "François", name: "François SEGRET", sex: "m",
+              lines: ["né le 3 nov. 1819, Châtillon-sur-Cher", "† 5 juin 1893, Bracieux (41)", "bûcheron"],
+              father: "eusice", mother: "courtas" },
+  corset:   { first: "Sophie", name: "Sophie CORSET", sex: "f",
+              lines: ["née le 25 sept. 1822, Châtillon-sur-Cher", "† 2 nov. 1893, Bracieux (41)", "journalière"],
+              father: "fcorset", mother: "hardouin" },
+  eusice:   { first: "Eusice", name: "Eusice SEGRET", sex: "m",
+              lines: ["né en 1775, Châtillon-sur-Cher", "† 19 février 1845, Châtillon-sur-Cher", "vigneron"],
+              father: "jeansegret", mother: "chuet" },
+  courtas:  { first: "Catherine", name: "Catherine COURTAS", sex: "f",
+              lines: ["née vers 1783, Méhers (41)", "† 27 mai 1826, Châtillon-sur-Cher"] },
+  jeansegret: { first: "Jean", name: "Jean SEGRET", sex: "m",
+              lines: ["né en 1747, Châtillon-sur-Cher"] },
+  chuet:    { first: "Marie", name: "Marie CHUET", sex: "f",
+              lines: ["née le 8 février 1742", "Châtillon-sur-Cher (41)"] },
+  fcorset:  { first: "François", name: "François CORSET", sex: "m",
+              lines: ["né le 28 janv. 1800, Châtillon-sur-Cher", "† 12 janv. 1836, Châtillon-sur-Cher"] },
+  hardouin: { first: "Marie", name: "Marie HARDOUIN", sex: "f",
+              lines: ["née le 22 oct. 1795, Châtillon-sur-Cher", "† 17 avril 1850, Châtillon-sur-Cher"] },
+  basiledunas: { first: "Basile", name: "Basile Aimé Henri DUNAS", sex: "m",
+              lines: ["né le 31 déc. 1876, Lamnay (72)", "† 10 février 1924, Blois (41)", "maréchal-ferrant, cheminot"],
+              flag: "marié le 5 juin 1902, Mainvilliers",
+              father: "prosper", mother: "neveu" },
+  ricordeau: { first: "Constance", name: "Constance RICORDEAU", sex: "f",
+              lines: ["née le 27 août 1884, Lavaré (72)", "couturière, concierge"],
+              father: "alphonsericordeau", mother: "journet" },
+  alphonsericordeau: { first: "Alphonse", name: "Alphonse RICORDEAU", sex: "m",
+              lines: ["journalier"] },
+  journet:  { first: "Hortense", name: "Hortense JOURNET", sex: "f",
+              lines: ["† 22 sept. 1891, Coudrecieux (72)"] },
+  prosper:  { first: "Prosper", name: "Prosper Aimé DUNAS", sex: "m",
+              lines: ["né le 5 janvier 1849, Lamnay (72)", "† 13 janv. 1909, St-Marc-du-Cor", "scieur de long, charpentier"],
+              flag: "marié le 8 juin 1875, Courgenard",
+              mother: "francoiseaimee" },
+  neveu:    { first: "Eugénie", name: "Eugénie NEVEU", sex: "f",
+              lines: ["née le 25 déc. 1854, Lamnay (72)", "† 1881, Lamnay (72)"],
+              father: "fneveu", mother: "euphrasie" },
+  francoiseaimee: { first: "Françoise Aimée", name: "Françoise Aimée DUNAS", sex: "f",
+              lines: ["née le 31 août 1828, Lamnay (72)", "† 7 nov. 1876, Paris 14e", "domestique, tapissière"],
+              father: "basilejacques", mother: "doyen" },
+  fneveu:   { first: "François Alexandre", name: "François Alexandre NEVEU", sex: "m",
+              lines: ["né le 26 juillet 1833, Gréez-sur-Roc", "† 27 janvier 1911, Lamnay (72)", "sabotier, charpentier"],
+              flag: "marié le 13 février 1854, Lamnay",
+              father: "fneveu2", mother: "legros" },
+  euphrasie: { first: "Euphrasie", name: "Euphrasie DUNAS", sex: "f",
+              lines: ["née le 13 mars 1834, Lamnay (72)", "† 23 janvier 1901, Montmirail", "couturière"],
+              flag: "soeur de Françoise Aimée Dunas" },
+  fneveu2:  { first: "François", name: "François NEVEU", sex: "m",
+              lines: ["né en 1806", "† 27 déc. 1832, Gréez-sur-Roc"] },
+  legros:   { first: "Marie Louise", name: "Marie Louise LEGROS", sex: "f",
+              lines: ["née en 1801", "† 28 janvier 1881"] },
+  basilejacques: { first: "Basile Jacques", name: "Basile Jacques DUNAS", sex: "m",
+              lines: ["né le 6 février 1805, Cherreau (72)", "† 2 nov. 1879, Lamnay (72)", "charpentier"],
+              flag: "marié le 23 avril 1827, Cherreau",
+              father: "jacquesandre", mother: "marais" },
+  doyen:    { first: "Françoise", name: "Françoise DOYEN", sex: "f",
+              lines: ["née le 11 février 1810, Lamnay (72)", "† 26 juin 1879, Lamnay (72)"] },
+  jacquesandre: { first: "Jacques André", name: "Jacques André DUNAS", sex: "m",
+              lines: ["né le 25 avril 1761, Bonnétable (72)", "† 1827, Cherreau (72)", "journalier, cultivateur"],
+              flag: "marié le 14 février 1786",
+              father: "andredunas", mother: "drouet" },
+  marais:   { first: "Marie", name: "Marie MARAIS", sex: "f",
+              lines: ["née le 12 nov. 1762, Torcé-en-Vallée", "† 15 déc. 1830, Cherreau (72)"] },
+  andredunas: { first: "André", name: "André DUNAS", sex: "m",
+              lines: ["né en 1735, Cherreau (72)", "couvreur, charpentier"],
+              flag: "marié le 27 juillet 1757, Bonnétable",
+              father: "francoisdunas", mother: "poussin" },
+  drouet:   { first: "Anne", name: "Anne DROUET", sex: "f",
+              lines: ["née en 1726"] },
+  francoisdunas: { first: "François", name: "François DUNAS", sex: "m",
+              lines: ["né en 1705, Cherré (72)", "couvreur"],
+              flag: "marié le 4 novembre 1728, Cherré",
+              father: "francoisdunas2", mother: "lecouble" },
+  poussin:  { first: "Françoise", name: "Françoise POUSSIN", sex: "f",
+              lines: ["née en 1702, La Ferté-Bernard", "† 1766, La Ferté-Bernard (72)"] },
+  francoisdunas2: { first: "François", name: "François DUNAS", sex: "m",
+              lines: ["né en 1680"] },
+  lecouble: { first: "Marie", name: "Marie LECOUBLE", sex: "f", lines: [] }
+};
+const rootId = "aude";
+const generations = ["Aude", "Parents", "Grands-parents", "Arrière-grands-parents",
+                     "Génération 5", "Génération 6", "Génération 7", "Génération 8",
+                     "Génération 9", "Génération 10", "Génération 11", "Génération 12"];
+
+const BW = 216, BH = 104, SX = 236, SY = 172, MX = 200, MY = 24;
+const NS = "http://www.w3.org/2000/svg";
+const pos = {};
+let nextLeaf = 0, maxDepth = 0;
+
+function parentsOf(id) {
+  const p = people[id];
+  let f = p.father, m = p.mother;
+  if (!f && !m) return null;
+  if (!f) { f = id + "_pere"; people[f] = { unknown: true, sex: "m", name: "Inconnu", lines: ["père de " + p.first] }; }
+  if (!m) { m = id + "_mere"; people[m] = { unknown: true, sex: "f", name: "Inconnue", lines: ["mère de " + p.first] }; }
+  return [f, m];
+}
+
+function groupOf(id) {
+  const p = people[id];
+  return (p.sibsBefore || []).concat([id], p.sibsAfter || []);
+}
+
+function leafWidth(id) {
+  const n = groupOf(id).length, pr = parentsOf(id);
+  return pr ? Math.max(n, leafWidth(pr[0]) + leafWidth(pr[1])) : n;
+}
+
+function place(id, depth) {
+  maxDepth = Math.max(maxDepth, depth);
+  const pr = parentsOf(id), group = groupOf(id), n = group.length;
+  const self = group.indexOf(id);
+  let first;
+  if (pr) {
+    const start = nextLeaf, w = leafWidth(pr[0]) + leafWidth(pr[1]);
+    if (n > w) nextLeaf += (n - w) / 2;
+    const a = place(pr[0], depth + 1), b = place(pr[1], depth + 1);
+    // La fratrie est centrée sous ses parents, sans déborder sur la branche voisine à gauche.
+    first = Math.max(start, (a + b) / 2 - (n - 1) / 2);
+    nextLeaf = Math.max(nextLeaf, start + Math.max(n, w), first + n);
+    people[id].parentIds = pr;
+    people[id].group = group;
+  } else {
+    first = nextLeaf;
+    nextLeaf += n;
+  }
+  group.forEach((g, i) => { pos[g] = { x: first + i, depth }; });
+  return first + self;
+}
+
+function el(tag, attrs, text) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (text !== undefined) e.textContent = text;
+  return e;
+}
+
+place(rootId, 0);
+const root = people[rootId];
+let maxX = nextLeaf - 1;
+if (root.spouse) {
+  pos[root.spouse] = { x: pos[rootId].x + 1, depth: 0 };
+  maxX = Math.max(maxX, pos[root.spouse].x);
+}
+
+const px = id => MX + pos[id].x * SX;
+const py = id => MY + (maxDepth - pos[id].depth) * SY;
+const W = MX + maxX * SX + BW + 24;
+const H = MY * 2 + maxDepth * SY + BH;
+const svg = el("svg", { viewBox: "0 0 " + W + " " + H, width: W, height: H, role: "img",
+                        "aria-label": "Arbre généalogique ascendant d'Aude Moreau" });
+
+for (let d = 0; d <= maxDepth; d++) {
+  const y = MY + (maxDepth - d) * SY + BH / 2 + 4;
+  svg.appendChild(el("text", { x: 8, y: y, class: "gen" }, (generations[d] || "").toUpperCase()));
+}
+
+for (const id in pos) {
+  const p = people[id];
+  if (!p.parentIds) continue;
+  const cTop = py(id);
+  const midY = cTop - (SY - BH) / 2;
+  const fx = px(p.parentIds[0]) + BW / 2, mx = px(p.parentIds[1]) + BW / 2;
+  const pBottom = py(p.parentIds[0]) + BH;
+  const kids = (p.group || [id]).map(k => px(k) + BW / 2);
+  const all = kids.concat([fx, mx]);
+  let d = "M" + fx + "," + pBottom + " V" + midY + " M" + mx + "," + pBottom + " V" + midY +
+          " M" + Math.min(...all) + "," + midY + " H" + Math.max(...all);
+  kids.forEach(k => { d += " M" + k + "," + midY + " V" + cTop; });
+  svg.appendChild(el("path", { d: d, class: "link" + (p.uncertainParents ? " uncertain" : "") }));
+}
+
+if (root.spouse) {
+  const y = py(rootId) + BH / 2, x1 = px(rootId) + BW, x2 = px(root.spouse);
+  svg.appendChild(el("line", { x1: x1, y1: y - 3, x2: x2, y2: y - 3, class: "marriage" }));
+  svg.appendChild(el("line", { x1: x1, y1: y + 3, x2: x2, y2: y + 3, class: "marriage" }));
+}
+
+// ---- Âge au décès, calculé à partir des lignes "né(e) ..." et "† ..." ----
+const MOIS = { janv: 1, janvier: 1, "févr": 2, "fév": 2, "février": 2, mars: 3, avr: 4, avril: 4, mai: 5, juin: 6,
+               juil: 7, juillet: 7, "août": 8, sept: 9, septembre: 9, oct: 10, octobre: 10, nov: 11, novembre: 11,
+               "déc": 12, "décembre": 12 };
+function lireDate(t) {
+  const m = t.match(/(?:(\d{1,2})(?:er)?\s+([a-zéûô]+)\.?\s+)?(\d{4})/i);
+  if (!m) return null;
+  const mo = m[2] ? MOIS[m[2].toLowerCase()] : 0;
+  return { y: +m[3], m: mo || 0, d: mo ? +m[1] : 0 };
+}
+function ageDeces(lines) {
+  const one = lines.find(t => /^\d{4}\s*-\s*\d{4}$/.test(t));
+  if (one) { const a = one.split("-").map(Number); return { i: lines.indexOf(one), txt: "env. " + (a[1] - a[0]) + " ans" }; }
+  const bi = lines.findIndex(t => /^née? /.test(t)), di = lines.findIndex(t => /^† /.test(t));
+  if (bi < 0 || di < 0 || /après|avant|vers/.test(lines[di])) return null;
+  const b = lireDate(lines[bi]), d = lireDate(lines[di]);
+  if (!b || !d) return null;
+  const exact = b.d && d.d && !/vers/.test(lines[bi]);
+  if (!exact) return { i: di, txt: "env. " + (d.y - b.y) + " ans" };
+  let mois = (d.y - b.y) * 12 + (d.m - b.m) - (d.d < b.d ? 1 : 0);
+  if (mois >= 24) return { i: di, txt: Math.floor(mois / 12) + " ans" };
+  if (mois >= 1) return { i: di, txt: mois + " mois" };
+  const jours = Math.round((Date.UTC(d.y, d.m - 1, d.d) - Date.UTC(b.y, b.m - 1, b.d)) / 86400000);
+  return { i: di, txt: jours + (jours > 1 ? " jours" : " jour") };
+}
+function avecAge(lines) {
+  const a = ageDeces(lines || []);
+  return (lines || []).map((t, i) => (a && a.i === i) ? t + " (" + a.txt + ")" : t);
+}
+// Resserre une ligne trop large pour qu'elle tienne dans la case
+function ajuster(svgEl, largeur) {
+  svgEl.querySelectorAll("text.line").forEach(t => {
+    if (t.getComputedTextLength() > largeur) {
+      t.setAttribute("textLength", largeur); t.setAttribute("lengthAdjust", "spacingAndGlyphs");
+    }
+  });
+}
+
+for (const id in pos) {
+  const p = people[id], x = px(id), y = py(id), cx = x + BW / 2;
+  const cls = p.unknown ? "unknown" : (p.verify ? "averif" : p.sex);
+  svg.appendChild(el("rect", { x: x, y: y, width: BW, height: BH, rx: 8, class: "box " + cls }));
+  const tcls = p.unknown ? " unknown-text" : "";
+  svg.appendChild(el("text", { x: cx, y: y + 24, "text-anchor": "middle", class: "name" + tcls }, p.name));
+  avecAge(p.lines).forEach((t, i) => {
+    svg.appendChild(el("text", { x: cx, y: y + 43 + i * 16, "text-anchor": "middle", class: "line" + tcls }, t));
+  });
+  if (p.flag) {
+    svg.appendChild(el("text", { x: cx, y: y + BH - 9, "text-anchor": "middle", class: "flag" }, p.flag));
+  }
+}
+
+document.getElementById("tree").appendChild(svg);
+ajuster(svg, BW - 10);
+</script>
+</body>
+</html>
